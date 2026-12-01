@@ -1,5 +1,4 @@
 DateHeader,Hub,SettlementPrice
-2026-11-24,ANR-SE,2.59
 2026-11-25,ANR-SE,2.655
 2026-11-26,ANR-SE,2.476
 2026-11-27,ANR-SE,2.476
@@ -37,7 +36,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,ANR-SE,2.877
 2026-12-30,ANR-SE,2.877
 2026-12-31,ANR-SE,2.877
-2026-11-24,ANR-SW,2.49
 2026-11-25,ANR-SW,2.49
 2026-11-26,ANR-SW,2.2549
 2026-11-27,ANR-SW,2.2549
@@ -75,7 +73,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,ANR-SW,2.674
 2026-12-30,ANR-SW,2.674
 2026-12-31,ANR-SW,2.674
-2026-11-24,Algonquin,3.27
 2026-11-25,Algonquin,2.8
 2026-11-26,Algonquin,2.15
 2026-11-27,Algonquin,2.15
@@ -113,7 +110,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Algonquin,7.2015
 2026-12-30,Algonquin,7.2015
 2026-12-31,Algonquin,7.2015
-2026-11-24,CG-Mainline,2.53
 2026-11-25,CG-Mainline,2.58
 2026-11-26,CG-Mainline,2.3159
 2026-11-27,CG-Mainline,2.3159
@@ -151,7 +147,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,CG-Mainline,2.6
 2026-12-30,CG-Mainline,2.6
 2026-12-31,CG-Mainline,2.6
-2026-11-24,CG-Onshore,2.645
 2026-11-25,CG-Onshore,2.65
 2026-11-26,CG-Onshore,2.4026
 2026-11-27,CG-Onshore,2.4026
@@ -189,7 +184,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,CG-Onshore,2.819
 2026-12-30,CG-Onshore,2.819
 2026-12-31,CG-Onshore,2.819
-2026-11-24,CIG,2.425
 2026-11-25,CIG,2.515
 2026-11-26,CIG,2.333
 2026-11-27,CIG,2.333
@@ -227,7 +221,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,CIG,2.574
 2026-12-30,CIG,2.574
 2026-12-31,CIG,2.574
-2026-11-24,Cheyenne Hub,2.485
 2026-11-25,Cheyenne Hub,2.52
 2026-11-26,Cheyenne Hub,2.315
 2026-11-27,Cheyenne Hub,2.315
@@ -265,7 +258,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Cheyenne Hub,2.574
 2026-12-30,Cheyenne Hub,2.574
 2026-12-31,Cheyenne Hub,2.574
-2026-11-24,Chicago,2.585
 2026-11-25,Chicago,2.615
 2026-11-26,Chicago,2.3795
 2026-11-27,Chicago,2.3795
@@ -303,7 +295,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Chicago,2.6585
 2026-12-30,Chicago,2.6585
 2026-12-31,Chicago,2.6585
-2026-11-24,Consumers,2.455
 2026-11-25,Consumers,2.48
 2026-11-26,Consumers,2.3005
 2026-11-27,Consumers,2.3005
@@ -341,7 +332,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Consumers,2.515
 2026-12-30,Consumers,2.515
 2026-12-31,Consumers,2.515
-2026-11-24,EP West Texas,1.92
 2026-11-25,EP West Texas,2.155
 2026-11-26,EP West Texas,2.1872
 2026-11-27,EP West Texas,2.1872
@@ -379,7 +369,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,EP West Texas,1.7045
 2026-12-30,EP West Texas,1.7045
 2026-12-31,EP West Texas,1.7045
-2026-11-24,Eastern Gas-South,2.055
 2026-11-25,Eastern Gas-South,1.76
 2026-11-26,Eastern Gas-South,1.2882
 2026-11-27,Eastern Gas-South,1.2882
@@ -417,7 +406,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Eastern Gas-South,1.9515
 2026-12-30,Eastern Gas-South,1.9515
 2026-12-31,Eastern Gas-South,1.9515
-2026-11-24,Enable Gas,2.58
 2026-11-25,Enable Gas,2.6
 2026-11-26,Enable Gas,2.3819
 2026-11-27,Enable Gas,2.3819
@@ -455,7 +443,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Enable Gas,2.644
 2026-12-30,Enable Gas,2.644
 2026-12-31,Enable Gas,2.644
-2026-11-24,Enbridge-Dawn,2.415
 2026-11-25,Enbridge-Dawn,2.495
 2026-11-26,Enbridge-Dawn,2.28
 2026-11-27,Enbridge-Dawn,2.28
@@ -493,7 +480,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Enbridge-Dawn,2.5545
 2026-12-30,Enbridge-Dawn,2.5545
 2026-12-31,Enbridge-Dawn,2.5545
-2026-11-24,FGT-Z3,3.805
 2026-11-25,FGT-Z3,3.655
 2026-11-26,FGT-Z3,3.4201
 2026-11-27,FGT-Z3,3.4201
@@ -531,7 +517,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,FGT-Z3,4.01
 2026-12-30,FGT-Z3,4.01
 2026-12-31,FGT-Z3,4.01
-2026-11-24,HSC,2.055
 2026-11-25,HSC,2.32
 2026-11-26,HSC,2.3636
 2026-11-27,HSC,2.3636
@@ -569,7 +554,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,HSC,2.395
 2026-12-30,HSC,2.395
 2026-12-31,HSC,2.395
-2026-11-24,Henry,3.28
 2026-11-25,Henry,3.295
 2026-11-26,Henry,3.2556
 2026-11-27,Henry,3.2556
@@ -607,7 +591,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Henry,3.265
 2026-12-30,Henry,3.265
 2026-12-31,Henry,3.265
-2026-11-24,Iroquois (into),2.535
 2026-11-25,Iroquois (into),2.56
 2026-11-26,Iroquois (into),2.2499
 2026-11-27,Iroquois (into),2.2499
@@ -645,7 +628,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Iroquois (into),4.5815
 2026-12-30,Iroquois (into),4.5815
 2026-12-31,Iroquois (into),4.5815
-2026-11-24,Iroquois-Z2,2.95
 2026-11-25,Iroquois-Z2,2.755
 2026-11-26,Iroquois-Z2,2.2787
 2026-11-27,Iroquois-Z2,2.2787
@@ -683,7 +665,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Iroquois-Z2,6.439
 2026-12-30,Iroquois-Z2,6.439
 2026-12-31,Iroquois-Z2,6.439
-2026-11-24,Katy,2.29
 2026-11-25,Katy,2.495
 2026-11-26,Katy,2.3352
 2026-11-27,Katy,2.3352
@@ -721,7 +702,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Katy,2.43
 2026-12-30,Katy,2.43
 2026-12-31,Katy,2.43
-2026-11-24,Kern Delivered,2.67
 2026-11-25,Kern Delivered,2.715
 2026-11-26,Kern Delivered,2.3502
 2026-11-27,Kern Delivered,2.3502
@@ -759,7 +739,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Kern Delivered,3.44
 2026-12-30,Kern Delivered,3.44
 2026-12-31,Kern Delivered,3.44
-2026-11-24,Michcon,2.465
 2026-11-25,Michcon,2.505
 2026-11-26,Michcon,2.3084
 2026-11-27,Michcon,2.3084
@@ -797,7 +776,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Michcon,2.429
 2026-12-30,Michcon,2.429
 2026-12-31,Michcon,2.429
-2026-11-24,Millennium East Pool,2.12
 2026-11-25,Millennium East Pool,1.73
 2026-11-26,Millennium East Pool,1.2775
 2026-11-27,Millennium East Pool,1.2775
@@ -835,7 +813,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Millennium East Pool,2.2305
 2026-12-30,Millennium East Pool,2.2305
 2026-12-31,Millennium East Pool,2.2305
-2026-11-24,NGPL-Midcont Pool,2.48
 2026-11-25,NGPL-Midcont Pool,2.45
 2026-11-26,NGPL-Midcont Pool,2.3372
 2026-11-27,NGPL-Midcont Pool,2.3372
@@ -873,7 +850,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NGPL-Midcont Pool,2.51
 2026-12-30,NGPL-Midcont Pool,2.51
 2026-12-31,NGPL-Midcont Pool,2.51
-2026-11-24,NGPL-STX,2.28
 2026-11-25,NGPL-STX,2.435
 2026-11-26,NGPL-STX,2.3057
 2026-11-27,NGPL-STX,2.3057
@@ -911,7 +887,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NGPL-STX,2.3845
 2026-12-30,NGPL-STX,2.3845
 2026-12-31,NGPL-STX,2.3845
-2026-11-24,NGPL-TxOk,2.47
 2026-11-25,NGPL-TxOk,2.54
 2026-11-26,NGPL-TxOk,2.38
 2026-11-27,NGPL-TxOk,2.38
@@ -949,7 +924,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NGPL-TxOk,2.495
 2026-12-30,NGPL-TxOk,2.495
 2026-12-31,NGPL-TxOk,2.495
-2026-11-24,NNG-Demarc,2.69
 2026-11-25,NNG-Demarc,2.805
 2026-11-26,NNG-Demarc,2.3453
 2026-11-27,NNG-Demarc,2.3453
@@ -987,7 +961,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NNG-Demarc,2.775
 2026-12-30,NNG-Demarc,2.775
 2026-12-31,NNG-Demarc,2.775
-2026-11-24,NNG-Ventura,2.635
 2026-11-25,NNG-Ventura,2.765
 2026-11-26,NNG-Ventura,2.3338
 2026-11-27,NNG-Ventura,2.3338
@@ -1025,7 +998,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NNG-Ventura,2.8015
 2026-12-30,NNG-Ventura,2.8015
 2026-12-31,NNG-Ventura,2.8015
-2026-11-24,NWP-Rockies,2.54
 2026-11-25,NWP-Rockies,2.57
 2026-11-26,NWP-Rockies,2.37
 2026-11-27,NWP-Rockies,2.37
@@ -1063,7 +1035,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NWP-Rockies,2.96
 2026-12-30,NWP-Rockies,2.96
 2026-12-31,NWP-Rockies,2.96
-2026-11-24,NWP-Sumas,2.485
 2026-11-25,NWP-Sumas,2.46
 2026-11-26,NWP-Sumas,2.595
 2026-11-27,NWP-Sumas,2.595
@@ -1101,7 +1072,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,NWP-Sumas,3.1565
 2026-12-30,NWP-Sumas,3.1565
 2026-12-31,NWP-Sumas,3.1565
-2026-11-24,ONEOK,2.445
 2026-11-25,ONEOK,2.415
 2026-11-26,ONEOK,2.2915
 2026-11-27,ONEOK,2.2915
@@ -1139,7 +1109,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,ONEOK,2.4545
 2026-12-30,ONEOK,2.4545
 2026-12-31,ONEOK,2.4545
-2026-11-24,PG&E-Citygate,3.41
 2026-11-25,PG&E-Citygate,3.535
 2026-11-26,PG&E-Citygate,3.4336
 2026-11-27,PG&E-Citygate,3.4336
@@ -1177,7 +1146,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,PG&E-Citygate,3.63
 2026-12-30,PG&E-Citygate,3.63
 2026-12-31,PG&E-Citygate,3.63
-2026-11-24,PGT-Malin,2.565
 2026-11-25,PGT-Malin,2.645
 2026-11-26,PGT-Malin,2.494
 2026-11-27,PGT-Malin,2.494
@@ -1215,7 +1183,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,PGT-Malin,2.995
 2026-12-30,PGT-Malin,2.995
 2026-12-31,PGT-Malin,2.995
-2026-11-24,Panhandle,2.5
 2026-11-25,Panhandle,2.45
 2026-11-26,Panhandle,2.2547
 2026-11-27,Panhandle,2.2547
@@ -1253,7 +1220,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Panhandle,2.4675
 2026-12-30,Panhandle,2.4675
 2026-12-31,Panhandle,2.4675
-2026-11-24,Permian (EP),1.925
 2026-11-25,Permian (EP),2.16
 2026-11-26,Permian (EP),2.1793
 2026-11-27,Permian (EP),2.1793
@@ -1291,7 +1257,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Permian (EP),1.9565
 2026-12-30,Permian (EP),1.9565
 2026-12-31,Permian (EP),1.9565
-2026-11-24,Pine Prairie,2.64
 2026-11-25,Pine Prairie,2.67
 2026-11-26,Pine Prairie,2.4664
 2026-11-27,Pine Prairie,2.4664
@@ -1329,7 +1294,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Pine Prairie,2.7445
 2026-12-30,Pine Prairie,2.7445
 2026-12-31,Pine Prairie,2.7445
-2026-11-24,REX-Z3,2.525
 2026-11-25,REX-Z3,2.56
 2026-11-26,REX-Z3,2.335
 2026-11-27,REX-Z3,2.335
@@ -1367,7 +1331,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,REX-Z3,2.5875
 2026-12-30,REX-Z3,2.5875
 2026-12-31,REX-Z3,2.5875
-2026-11-24,San Juan (EP),2.15
 2026-11-25,San Juan (EP),2.3
 2026-11-26,San Juan (EP),2.2978
 2026-11-27,San Juan (EP),2.2978
@@ -1405,7 +1368,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,San Juan (EP),2.495
 2026-12-30,San Juan (EP),2.495
 2026-12-31,San Juan (EP),2.495
-2026-11-24,Socal-Border,2.57
 2026-11-25,Socal-Border,2.705
 2026-11-26,Socal-Border,2.4576
 2026-11-27,Socal-Border,2.4576
@@ -1443,7 +1405,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Socal-Border,3.44
 2026-12-30,Socal-Border,3.44
 2026-12-31,Socal-Border,3.44
-2026-11-24,Socal-Citygate,3.5
 2026-11-25,Socal-Citygate,3.6
 2026-11-26,Socal-Citygate,3.3802
 2026-11-27,Socal-Citygate,3.3802
@@ -1481,7 +1442,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Socal-Citygate,4.2
 2026-12-30,Socal-Citygate,4.2
 2026-12-31,Socal-Citygate,4.2
-2026-11-24,Sonat-Z0,3.77
 2026-11-25,Sonat-Z0,3.67
 2026-11-26,Sonat-Z0,3.2545
 2026-11-27,Sonat-Z0,3.2545
@@ -1519,7 +1479,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Sonat-Z0,3.7765
 2026-12-30,Sonat-Z0,3.7765
 2026-12-31,Sonat-Z0,3.7765
-2026-11-24,Southern Star,2.355
 2026-11-25,Southern Star,2.475
 2026-11-26,Southern Star,2.3898
 2026-11-27,Southern Star,2.3898
@@ -1557,7 +1516,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Southern Star,2.764
 2026-12-30,Southern Star,2.764
 2026-12-31,Southern Star,2.764
-2026-11-24,TCO,2.05
 2026-11-25,TCO,1.79
 2026-11-26,TCO,1.3907
 2026-11-27,TCO,1.3907
@@ -1595,7 +1553,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TCO,2.0215
 2026-12-30,TCO,2.0215
 2026-12-31,TCO,2.0215
-2026-11-24,TETCO-ELA,2.6
 2026-11-25,TETCO-ELA,2.655
 2026-11-26,TETCO-ELA,2.4666
 2026-11-27,TETCO-ELA,2.4666
@@ -1633,7 +1590,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TETCO-ELA,2.8345
 2026-12-30,TETCO-ELA,2.8345
 2026-12-31,TETCO-ELA,2.8345
-2026-11-24,TETCO-M2 (receipts),2.03
 2026-11-25,TETCO-M2 (receipts),1.735
 2026-11-26,TETCO-M2 (receipts),1.2823
 2026-11-27,TETCO-M2 (receipts),1.2823
@@ -1671,7 +1627,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TETCO-M2 (receipts),1.9765
 2026-12-30,TETCO-M2 (receipts),1.9765
 2026-12-31,TETCO-M2 (receipts),1.9765
-2026-11-24,TETCO-M3,2.165
 2026-11-25,TETCO-M3,1.835
 2026-11-26,TETCO-M3,1.3952
 2026-11-27,TETCO-M3,1.3952
@@ -1709,7 +1664,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TETCO-M3,2.734
 2026-12-30,TETCO-M3,2.734
 2026-12-31,TETCO-M3,2.734
-2026-11-24,TETCO-STX,2.205
 2026-11-25,TETCO-STX,2.405
 2026-11-26,TETCO-STX,2.3308
 2026-11-27,TETCO-STX,2.3308
@@ -1747,7 +1701,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TETCO-STX,2.402
 2026-12-30,TETCO-STX,2.402
 2026-12-31,TETCO-STX,2.402
-2026-11-24,TETCO-WLA,2.57
 2026-11-25,TETCO-WLA,2.65
 2026-11-26,TETCO-WLA,2.4507
 2026-11-27,TETCO-WLA,2.4507
@@ -1785,7 +1738,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TETCO-WLA,2.819
 2026-12-30,TETCO-WLA,2.819
 2026-12-31,TETCO-WLA,2.819
-2026-11-24,TGP-500L,3.805
 2026-11-25,TGP-500L,3.64
 2026-11-26,TGP-500L,3.2888
 2026-11-27,TGP-500L,3.2888
@@ -1823,7 +1775,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-500L,3.981
 2026-12-30,TGP-500L,3.981
 2026-12-31,TGP-500L,3.981
-2026-11-24,TGP-800L,2.515
 2026-11-25,TGP-800L,2.615
 2026-11-26,TGP-800L,2.4015
 2026-11-27,TGP-800L,2.4015
@@ -1861,7 +1812,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-800L,2.7515
 2026-12-30,TGP-800L,2.7515
 2026-12-31,TGP-800L,2.7515
-2026-11-24,TGP-Z0,2.255
 2026-11-25,TGP-Z0,2.42
 2026-11-26,TGP-Z0,2.3632
 2026-11-27,TGP-Z0,2.3632
@@ -1899,7 +1849,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-Z0,2.3215
 2026-12-30,TGP-Z0,2.3215
 2026-12-31,TGP-Z0,2.3215
-2026-11-24,TGP-Z1,2.415
 2026-11-25,TGP-Z1,2.53
 2026-11-26,TGP-Z1,2.559
 2026-11-27,TGP-Z1,2.559
@@ -1937,7 +1886,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-Z1,2.697
 2026-12-30,TGP-Z1,2.697
 2026-12-31,TGP-Z1,2.697
-2026-11-24,TGP-Z4 200L,2.27
 2026-11-25,TGP-Z4 200L,1.92
 2026-11-26,TGP-Z4 200L,1.6943
 2026-11-27,TGP-Z4 200L,1.6943
@@ -1975,7 +1923,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-Z4 200L,2.2295
 2026-12-30,TGP-Z4 200L,2.2295
 2026-12-31,TGP-Z4 200L,2.2295
-2026-11-24,TGP-Z4 300L,2.02
 2026-11-25,TGP-Z4 300L,1.685
 2026-11-26,TGP-Z4 300L,1.2931
 2026-11-27,TGP-Z4 300L,1.2931
@@ -2013,7 +1960,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-Z4 300L,2.009
 2026-12-30,TGP-Z4 300L,2.009
 2026-12-31,TGP-Z4 300L,2.009
-2026-11-24,TGP-Z6 200L North,3.75
 2026-11-25,TGP-Z6 200L North,3.0
 2026-11-26,TGP-Z6 200L North,2.35
 2026-11-27,TGP-Z6 200L North,2.35
@@ -2051,7 +1997,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-Z6 200L North,7.5915
 2026-12-30,TGP-Z6 200L North,7.5915
 2026-12-31,TGP-Z6 200L North,7.5915
-2026-11-24,TGP-Z6 200L South,2.985
 2026-11-25,TGP-Z6 200L South,2.7
 2026-11-26,TGP-Z6 200L South,2.15
 2026-11-27,TGP-Z6 200L South,2.15
@@ -2089,7 +2034,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGP-Z6 200L South,7.379
 2026-12-30,TGP-Z6 200L South,7.379
 2026-12-31,TGP-Z6 200L South,7.379
-2026-11-24,TGT (Zone 1),2.56
 2026-11-25,TGT (Zone 1),2.595
 2026-11-26,TGT (Zone 1),2.4053
 2026-11-27,TGT (Zone 1),2.4053
@@ -2127,7 +2071,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,TGT (Zone 1),2.679
 2026-12-30,TGT (Zone 1),2.679
 2026-12-31,TGT (Zone 1),2.679
-2026-11-24,Transco-165,2.15
 2026-11-25,Transco-165,1.79
 2026-11-26,Transco-165,1.3952
 2026-11-27,Transco-165,1.3952
@@ -2165,7 +2108,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-165,2.791
 2026-12-30,Transco-165,2.791
 2026-12-31,Transco-165,2.791
-2026-11-24,Transco-30,2.195
 2026-11-25,Transco-30,2.41
 2026-11-26,Transco-30,2.3375
 2026-11-27,Transco-30,2.3375
@@ -2203,7 +2145,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-30,2.2565
 2026-12-30,Transco-30,2.2565
 2026-12-31,Transco-30,2.2565
-2026-11-24,Transco-45,2.555
 2026-11-25,Transco-45,2.63
 2026-11-26,Transco-45,2.3969
 2026-11-27,Transco-45,2.3969
@@ -2241,7 +2182,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-45,2.7085
 2026-12-30,Transco-45,2.7085
 2026-12-31,Transco-45,2.7085
-2026-11-24,Transco-65,3.805
 2026-11-25,Transco-65,3.625
 2026-11-26,Transco-65,3.1656
 2026-11-27,Transco-65,3.1656
@@ -2279,7 +2219,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-65,3.9315
 2026-12-30,Transco-65,3.9315
 2026-12-31,Transco-65,3.9315
-2026-11-24,Transco-85,3.825
 2026-11-25,Transco-85,3.655
 2026-11-26,Transco-85,3.2701
 2026-11-27,Transco-85,3.2701
@@ -2317,7 +2256,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-85,3.831
 2026-12-30,Transco-85,3.831
 2026-12-31,Transco-85,3.831
-2026-11-24,Transco-Leidy,2.085
 2026-11-25,Transco-Leidy,1.755
 2026-11-26,Transco-Leidy,1.3247
 2026-11-27,Transco-Leidy,1.3247
@@ -2355,7 +2293,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-Leidy,2.092
 2026-12-30,Transco-Leidy,2.092
 2026-12-31,Transco-Leidy,2.092
-2026-11-24,Transco-Z3,3.13
 2026-11-25,Transco-Z3,3.08
 2026-11-26,Transco-Z3,3.2701
 2026-11-27,Transco-Z3,3.2701
@@ -2393,7 +2330,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-Z3,3.434
 2026-12-30,Transco-Z3,3.434
 2026-12-31,Transco-Z3,3.434
-2026-11-24,Transco-Z5,3.635
 2026-11-25,Transco-Z5,3.37
 2026-11-26,Transco-Z5,3.2894
 2026-11-27,Transco-Z5,3.2894
@@ -2431,7 +2367,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-Z5,3.3865
 2026-12-30,Transco-Z5,3.3865
 2026-12-31,Transco-Z5,3.3865
-2026-11-24,Transco-Z5 South,3.925
 2026-11-25,Transco-Z5 South,3.745
 2026-11-26,Transco-Z5 South,3.2894
 2026-11-27,Transco-Z5 South,3.2894
@@ -2469,7 +2404,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-Z5 South,4.5365
 2026-12-30,Transco-Z5 South,4.5365
 2026-12-31,Transco-Z5 South,4.5365
-2026-11-24,Transco-Z6  (non-NY),2.145
 2026-11-25,Transco-Z6  (non-NY),1.81
 2026-11-26,Transco-Z6  (non-NY),1.3452
 2026-11-27,Transco-Z6  (non-NY),1.3452
@@ -2507,7 +2441,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-Z6  (non-NY),2.5215
 2026-12-30,Transco-Z6  (non-NY),2.5215
 2026-12-31,Transco-Z6  (non-NY),2.5215
-2026-11-24,Transco-Z6 (NY),2.3
 2026-11-25,Transco-Z6 (NY),1.85
 2026-11-26,Transco-Z6 (NY),1.3725
 2026-11-27,Transco-Z6 (NY),1.3725
@@ -2545,7 +2478,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Transco-Z6 (NY),3.4385
 2026-12-30,Transco-Z6 (NY),3.4385
 2026-12-31,Transco-Z6 (NY),3.4385
-2026-11-24,Trunkline-Z1A,2.53
 2026-11-25,Trunkline-Z1A,2.54
 2026-11-26,Trunkline-Z1A,2.3173
 2026-11-27,Trunkline-Z1A,2.3173
@@ -2583,7 +2515,6 @@ DateHeader,Hub,SettlementPrice
 2026-12-29,Trunkline-Z1A,2.604
 2026-12-30,Trunkline-Z1A,2.604
 2026-12-31,Trunkline-Z1A,2.604
-2026-11-24,Waha,1.925
 2026-11-25,Waha,2.15
 2026-11-26,Waha,2.1896
 2026-11-27,Waha,2.1896

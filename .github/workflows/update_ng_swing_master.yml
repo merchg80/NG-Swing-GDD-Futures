@@ -191,5 +191,15 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update NG Swing GDD v2 master prices"
-            git push origin main
+            # The archive workflow can publish an independent commit during extraction.
+            for attempt in 1 2 3 4; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep "$attempt"
+            done
+            echo "::error::Unable to publish the master after four push attempts."
+            exit 1
           fi

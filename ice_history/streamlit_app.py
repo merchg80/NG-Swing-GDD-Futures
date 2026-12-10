@@ -4,6 +4,11 @@ import duckdb
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+import sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[1]) not in sys.path:
+    sys.path.append(str(_Path(__file__).resolve().parents[1]))
+from risk_navigation_url import report_tabs
 
 
 st.set_page_config(
@@ -356,7 +361,7 @@ def show_report(
     counts.index.name = "Month"
     counts.loc["TOTAL OBSERVATIONS"] = wide.count()
 
-    tabs = st.tabs([
+    tabs = report_tabs(st, 'pricing_report', [
         "Daily prices",
         "Monthly averages",
         "Observation counts",

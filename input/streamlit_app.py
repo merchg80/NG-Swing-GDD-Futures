@@ -13,6 +13,11 @@ from urllib.error import HTTPError, URLError
 
 import pandas as pd
 import streamlit as st
+import sys
+from pathlib import Path as _Path
+if str(_Path(__file__).resolve().parents[1]) not in sys.path:
+    sys.path.append(str(_Path(__file__).resolve().parents[1]))
+from risk_navigation_url import report_tabs
 from openpyxl import load_workbook
 from openpyxl.utils.cell import column_index_from_string
 
@@ -5254,7 +5259,7 @@ def main():
     c.metric('Reporting-period / unresolved flags',int(scoped_flags.requires_scheduled_review.sum()))
     coverage = None
     storage_ice=None;storage_mappings=None
-    overview,*tabs=st.tabs(['Overview','October cash','Forward reconciliation','Trade ledger','Monthly forwards','Flags',
+    overview,*tabs=report_tabs(st, 'risk_report', ['Overview','October cash','Forward reconciliation','Trade ledger','Monthly forwards','Flags',
                   'Cash sources','Daily price check','Monthly indexes','ICE forwards','WAPP records','Forward valuation','Physical balance','Run archive','Columbia storage','DEO storage','Storage pricing & summary','Counterparty exposure','Pool molecule balance','Parallel deal register'])
     with tabs[1]:
         st.subheader('Forward trade classification reconciliation')

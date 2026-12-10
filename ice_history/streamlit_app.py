@@ -404,14 +404,18 @@ def show_report(
 
 st.title("Natural Gas Pricing Analysis")
 
+MASTER = "NG Swing GDD master output"
+datasets = [MASTER, "ICE settlements", "Gas Daily master + ICE futures"]
+key = "pricing_analysis_dataset"
+if key not in st.session_state:
+    requested = st.query_params.get("dataset")
+    st.session_state[key] = requested if requested in datasets else MASTER
 section = st.sidebar.radio(
-    "Dataset",
-    options=[
-        "ICE settlements",
-        "NG Swing GDD master output",
-        "Gas Daily master + ICE futures",
-    ],
+    "Dataset", datasets, key=key,
+    format_func=lambda value: "Current run analysis" if value == MASTER else value,
 )
+if st.query_params.get("dataset") != section:
+    st.query_params["dataset"] = section
 
 if st.sidebar.button("Reload available data"):
     st.cache_data.clear()
@@ -459,7 +463,7 @@ if section == "NG Swing GDD master output" or compare_sources:
         st.error(str(error))
         st.stop()
 
-    st.header("NG Swing GDD master output")
+    st.header("Current run analysis")
 
     st.caption(
         f"Source: {path.relative_to(ROOT)}. "

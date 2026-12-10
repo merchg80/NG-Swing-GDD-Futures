@@ -127,7 +127,8 @@ def task_navigation(st,app):
         'Review retail invoice drafts':'Customer invoices','Issue retail invoices':'Issue customer invoice',
         'Send retail invoices':'Retail invoice distribution','Prepare ECAP confirmations':'ECAP final confirmations',
         'Issue/send TIRCO invoice with support':'TIRCO invoice issuance','Reconcile payments':'Payments and balances'}}[app]
-    selected=st.selectbox('Jump to the task you want to complete',list(routes),key='workflow_task_'+app)
+    from risk_navigation_url import choice as navigation_choice
+    selected=navigation_choice(st, st.selectbox, 'Jump to the task you want to complete', list(routes), key='workflow_task_'+app, parameter='workflow_task')
     def go():
         target=routes[selected]
         if app=='Mercury':

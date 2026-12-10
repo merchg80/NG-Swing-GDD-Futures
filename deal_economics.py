@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 import pandas as pd
 import streamlit as st
+from risk_navigation_url import report_tabs
 from pathlib import Path
 import pandas as pd
 import numpy as np
@@ -1012,7 +1013,7 @@ def run_economics_app():
         st.dataframe(format_table(scenario_monthly.reset_index().rename(columns={c:c+" profit ($)" for c in scenario_monthly.columns})), hide_index=True,use_container_width=True)
     st.download_button('Download offer comparison CSV',scenario_table.to_csv(index=False).encode(),'offer_comparison.csv','text/csv')
     st.download_button('Download monthly offer economics CSV',scenario_monthly.reset_index().to_csv(index=False).encode(),'monthly_offer_economics.csv','text/csv')
-    t1,t2,t3=st.tabs(['Monthly economics','Term comparisons','Method & source'])
+    t1,t2,t3=report_tabs(st, 'economics_report', ['Monthly economics','Term comparisons','Method & source'])
     with t1:
         st.line_chart(result[['nymex_h_settlement','market_rate','landed_rate','all_in_cost_rate','customer_rate']])
         st.bar_chart(result[['gross_profit']])

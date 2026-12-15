@@ -407,10 +407,93 @@ def show_report(
     )
 
 
+def show_forward_comparison(catalog, manifest_path):
+    st.header("Compare hub forwards")
+    products = [
+        "NG IF Futures",
+        "NG Basis LD1 for IF Futures",
+        "NG Index IF for GDD Futures",
+        "NG NGI Futures",
+        "NG Basis LD1 for NGI Futures",
+        "NG Index NGI for GDD Futures",
+    ]
+    monthly = catalog.loc[catalog["contract_type"].eq("F")]
+    products = [product for product in products if product in monthly["product"].values]
+    if not products:
+        st.info("No monthly hub forwards are available in the archive.")
+        return
+
+    product = st.selectbox("ICE product", products)
+    eligible = monthly.loc[monthly["product"].eq(product)]
+    trade_date = st.date_input(
+        "Settlement date",
+        value=eligible["last_trade_date"].max().date(),
+        min_value=eligible["first_trade_date"].min().date(),
+        max_value=eligible["last_trade_date"].max().date(),
+    )
+    as_of = pd.Timestamp(trade_date)
+    eligible = eligible.loc[
+        eligible["first_trade_date"].le(as_of)
+        & eligible["last_trade_date"].ge(as_of)
+        & eligible["strip"].ge(as_of.to_period("M").start_time)
+    ]
+    hubs = sorted(eligible["hub"].dropna().unique())
+    preferred = [hub for hub in ["TCO", "Eastern Gas-South", "HSC"] if hub in hubs]
+    selected = st.multiselect("Hubs / locations", hubs, default=preferred or hubs[:2])
+    if len(selected) < 2:
+        st.info("Select at least two hubs to compare.")
+        return
+
+    eligible = eligible.loc[eligible["hub"].isin(selected)]
+    months = sorted(eligible["strip"].dt.to_period("M").unique())
+    if len(months) > 1:
+        labels = [str(month) for month in months]
+        first, last = st.select_slider(
+            "Delivery months", labels, value=(labels[0], labels[min(11, len(labels) - 1)])
+        )
+        eligible = eligible.loc[eligible["strip"].dt.to_period("M").between(
+            pd.Period(first, freq="M"), pd.Period(last, freq="M")
+        )]
+
+    instruments = tuple(
+        instrument_tuple(row)
+        for row in eligible[IDENTITY].itertuples(index=False, name=None)
+    )
+    prices = query_prices(file_signature(manifest_path), instruments, trade_date, trade_date)
+    quotes = prices[["strip", "hub", "settlement_price"]].dropna().drop_duplicates()
+    quotes = quotes.assign(month=quotes["strip"].dt.to_period("M"))
+    if quotes.empty:
+        st.info("No ICE settlements for this selection. Try another trading date.")
+        return
+    if quotes.duplicated(["month", "hub"]).any():
+        st.warning("Multiple settlements match a hub and delivery month. The comparison is unavailable.")
+        return
+    delivery = eligible["strip"].dt.to_period("M")
+    wide = quotes.pivot(index="month", columns="hub", values="settlement_price").reindex(
+        index=pd.period_range(delivery.min(), delivery.max(), freq="M"), columns=selected
+    )
+    view = st.radio("Display", ["Settlement prices", "Spreads"], horizontal=True)
+    if view == "Spreads":
+        reference = st.selectbox("Reference hub", selected)
+        wide = wide.drop(columns=reference).sub(wide[reference], axis="index")
+        st.caption(f"Each spread is the hub settlement minus {reference} for the same delivery month.")
+    wide.index = wide.index.astype(str)
+    wide.index.name = "Delivery month"
+    fig = px.line(wide, markers=True, labels={"value": "$/MMBtu", "variable": "Hub"})
+    fig.update_xaxes(type="category")
+    st.plotly_chart(fig, use_container_width=True)
+    st.dataframe(wide.style.format("{:.4f}", na_rep="—"), use_container_width=True)
+    st.download_button(
+        "Download comparison CSV", wide.to_csv(), file_name=f"{product}_{view}_{trade_date}.csv",
+        mime="text/csv",
+    )
+
+
 st.title("Natural Gas Pricing Analysis")
 
 MASTER = "NG Swing GDD master output"
-datasets = [MASTER, "ICE settlements", "Gas Daily master + ICE futures"]
+FORWARD_COMPARISON = "Compare hub forwards"
+datasets = [MASTER, "ICE settlements", FORWARD_COMPARISON, "Gas Daily master + ICE futures"]
 key = "pricing_analysis_dataset"
 if key not in st.session_state:
     requested = st.query_params.get("dataset")
@@ -545,6 +628,10 @@ if section != "NG Swing GDD master output":
 
     if catalog.empty:
         st.warning("The instrument catalog is empty.")
+        st.stop()
+
+    if section == FORWARD_COMPARISON:
+        show_forward_comparison(catalog, manifest_path)
         st.stop()
 
     st.header("ICE settlements")

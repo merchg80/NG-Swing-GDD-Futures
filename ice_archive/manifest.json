@@ -544,6 +544,10 @@
       "part": "202101c0f95ce1220c616740.parquet",
       "sha256": "8a730438ee0619334448a79b559ea12ba92c3094d7002c7b6fb0be458e61435b"
     },
+    "input/icecleared_2026_12_22.xlsx": {
+      "part": "c34c841a1774a4bffe37ee12.parquet",
+      "sha256": "b16b901e0fb75f29e7707298cdb5326daea1a43d3290dbfc31277ab6bd761d4e"
+    },
     "input/icecleared_gas_08_31.xlsx": {
       "part": "003483a898292b12e6b4f8f7.parquet",
       "sha256": "20b7a827127c464c56bb665869e2e258e94cf6a3a7d4106458b2941c1dd866e4"
@@ -554,7 +558,7 @@
     },
     "input/icecleared_latest.xlsx": {
       "part": "8b00173e14fd14f394603a3e.parquet",
-      "sha256": "8a730438ee0619334448a79b559ea12ba92c3094d7002c7b6fb0be458e61435b"
+      "sha256": "b16b901e0fb75f29e7707298cdb5326daea1a43d3290dbfc31277ab6bd761d4e"
     }
   },
   "version": 1

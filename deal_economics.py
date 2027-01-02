@@ -464,10 +464,12 @@ def run_economics_app():
         return setting('WORKSTREAM_REPO'),setting('WORKSTREAM_GITHUB_TOKEN'),setting('WORKSTREAM_BRANCH','main')
     
     ws_repo,ws_token,ws_branch=workstream_config()
+    # Button state is ephemeral and cannot be restored through st.session_state.
+    action_widget_keys = {'wk_master_refresh', 'wk_use_newest_pricing'}
     if '_pricing_carry' in st.session_state:
         carried=st.session_state['_pricing_carry']
         for k,v in carried.get('widgets',{}).items():
-            if k not in ['wk_pricing_file','wk_asof'] and k not in st.session_state:
+            if k not in action_widget_keys | {'wk_pricing_file','wk_asof'} and k not in st.session_state:
                 if k in ['wk_start','wk_due','wk_client_current_end']:v=pd.Timestamp(v).date() if v else None
                 if k.startswith('wk_component_'):v=tuple(v)
                 st.session_state[k]=v
@@ -482,7 +484,7 @@ def run_economics_app():
         for k in list(st.session_state):
             if k.startswith(('wk_','offer_mode_','offer_override_','usage_')):del st.session_state[k]
         for k,v in pending.get('widgets',{}).items():
-            if k.startswith(('wk_','offer_mode_','offer_override_')):
+            if k.startswith(('wk_','offer_mode_','offer_override_')) and k not in action_widget_keys:
                 if k in ['wk_start','wk_due','wk_client_current_end']:v=pd.Timestamp(v).date() if v else None
                 if k.startswith('wk_component_'):v=tuple(v)
                 st.session_state[k]=v
@@ -857,7 +859,7 @@ def run_economics_app():
     import json
     widget_snapshot={}
     for k,v in st.session_state.items():
-        if k.startswith(('wk_','offer_mode_','offer_override_')) and k not in ['wk_pricing_file','wk_asof','wk_use_newest_pricing']:
+        if k.startswith(('wk_','offer_mode_','offer_override_')) and k not in action_widget_keys | {'wk_pricing_file','wk_asof'}:
             if hasattr(v,'isoformat'):v=v.isoformat()
             elif isinstance(v,tuple):v=list(v)
             widget_snapshot[k]=v

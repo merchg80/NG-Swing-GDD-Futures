@@ -138,6 +138,8 @@ with patch.object(econ,'ROOT',Path({folder!r})),patch('app_workflow_help.begin')
                 self.assertFalse(app.exception)
                 saved=app.session_state['_test_saved']
                 self.assertIs(saved['widgets']['wk_transport_pass_through'],choice)
+                self.assertNotIn('wk_master_refresh',saved['widgets'])
+                self.assertNotIn('wk_use_newest_pricing',saved['widgets'])
                 self.assertIs(saved['pricing_structure']['transport_pass_through'],choice)
                 app.session_state['_pending_workstream']=saved
                 app.run()
@@ -148,8 +150,11 @@ with patch.object(econ,'ROOT',Path({folder!r})),patch('app_workflow_help.begin')
                 self.assertIs(app.checkbox(key='wk_transport_pass_through').value,choice)
             legacy=dict(saved,widgets={k:v for k,v in saved['widgets'].items() if k!='wk_transport_pass_through'})
             legacy['pricing_structure']=dict(saved['pricing_structure'],transport_pass_through=True)
+            # Older snapshots could include read-only action-button widget keys.
+            legacy['widgets'].update(wk_master_refresh=True,wk_use_newest_pricing=True)
             app.session_state['_pending_workstream']=legacy
             app.run()
+            self.assertFalse(app.exception)
             self.assertTrue(app.checkbox(key='wk_transport_pass_through').value)
             app.radio(key='wk_pricing_mode').set_value('Fixed price').run()
             app.selectbox(key='offer_mode_12').set_value('Manual price').run()
